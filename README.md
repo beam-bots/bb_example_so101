@@ -4,6 +4,8 @@ SPDX-FileCopyrightText: 2026 James Harton
 SPDX-License-Identifier: Apache-2.0
 -->
 
+# Deprecated. See [beam-bots/bb_so101](https://github.com/beam-bots/bb_so101) instead.
+
 <img src="https://github.com/beam-bots/bb/blob/main/logos/beam_bots_logo.png?raw=true" alt="Beam Bots Logo" width="250" />
 
 # BB Example: SO-101
